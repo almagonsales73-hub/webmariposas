@@ -1,0 +1,138 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap');
+
+
+body{
+    font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+    background-color:#ffffff ;
+    color:#131212;
+  margin:0px;
+}
+.trus{
+   display: flex; 
+   justify-content: space-evenly;
+   background-color:#FF9A86  ;
+   padding: 10px 30px;
+   border-radius: 10px;
+   text-decoration: none;
+}
+.trus2{
+   display: flex; 
+   justify-content: space-evenly;
+   background-color:#FF9A86  ;
+   padding: 10px 30px; 
+   border-radius: 10px;
+   text-decoration: none;
+}
+
+
+h1{
+    font-family: "Gravitas One", serif;
+  font-weight: 4px;
+  font-style: normal;
+    margin: 0px 240px 0px 240px;
+    border: 10px black solid;
+    text-align: center;
+    padding: 40px 0px 40px 0px;
+}
+p{
+    font-size: 13px;
+    font-style: oblique;
+    
+    background-color: #ffffff
+}
+
+h2{
+    text-align: center;
+}
+
+.mariposa1{
+    background-color: #FFB399;
+    width: 500px;
+    color: black;
+    padding: 20px;
+    font-size:15px ;
+    margin-left: 30px;
+    border-radius:  20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mariposa2{
+    background-color: #FFB399;
+    width: 500px;
+    color: black;
+    padding: 20px;
+    font-size:15px ;
+    margin-left: 30px;
+    border-radius:  20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.mariposa3{
+    background-color: #FFB399;
+    width: 500px;
+    color: black;
+    padding: 20px;
+    font-size:15px ;
+    margin-left: 30px;
+    border-radius:  20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mariposa4{
+    background-color: #FFB399;
+    width: 500px;
+    color: black;
+    padding: 20px;
+    font-size:15px ;
+    margin-left: 30px;
+    border-radius:  20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mariposa5{
+    background-color: #FFB399;
+    width: 500px;
+    color: black;
+    padding: 20px;
+    font-size:15px ;
+    margin-left: 30px;
+    border-radius:  20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tipos{
+   display: flex; 
+   justify-content: center;
+}
+.navegacion{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+@media(max-width:768px){
+  .tipos{
+    flex-wrap:wrap ;
+   }
+ 
+}
+@media(max-width:567px){
+  .navegacion{
+    flex-wrap:wrap ;
+   }
+}
+    
